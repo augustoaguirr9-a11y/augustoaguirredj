@@ -1,14 +1,9 @@
 /* Bandcamp download catalogue below the Spotify player. */
 .music-downloads{margin-top:clamp(56px,8vw,110px);padding:clamp(24px,3.4vw,48px);border:1px solid rgba(8,8,8,.16);background:#e7e8e2;box-shadow:0 22px 45px rgba(0,0,0,.08)}
-.music-downloads-heading{display:flex;align-items:end;justify-content:space-between;gap:28px;padding-bottom:26px;border-bottom:1px solid rgba(8,8,8,.16)}
+.music-downloads-heading{display:flex;align-items:end;justify-content:space-between;gap:28px}
 .music-downloads-kicker{margin:0 0 12px!important;color:#617900!important;font:500 9px/1 var(--mono)!important;letter-spacing:.13em;text-transform:uppercase}
 .music-downloads h3{margin:0;font:700 clamp(40px,5.5vw,82px)/.84 var(--serif);letter-spacing:-.08em;text-transform:uppercase}
 .music-downloads-all{display:inline-flex;align-items:center;gap:15px;flex:none;padding:13px 0 8px;border-bottom:1px solid #080808;font:500 10px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:color .25s,border-color .25s}
 .music-downloads-all:hover{color:#617900;border-color:#617900}.music-downloads-all span{font-size:17px;color:#617900}
-.music-downloads-intro{max-width:530px;margin:24px 0 38px!important;color:#555752!important;font-size:13px!important;line-height:1.7!important}
-.music-track-list{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;padding:0;margin:0;list-style:none}
-.music-track-list li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;padding:17px 0;border-top:1px solid rgba(8,8,8,.13);transition:padding .28s var(--ease),border-color .28s ease}
-.music-track-list li:hover{padding-left:8px;border-color:#8caf00}.music-track-list li>span{color:#617900;font:500 9px/1 var(--mono);letter-spacing:.08em}
-.music-track-list p{min-width:0;margin:0!important;color:#111!important;font:600 13px/1.25 var(--sans)!important}.music-track-list small{display:block;margin-top:5px;color:#737570;font:500 8px/1.2 var(--mono);letter-spacing:.09em;text-transform:uppercase}
-.music-track-list a{display:inline-flex;align-items:center;gap:7px;color:#111;font:500 8px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;transition:color .22s}.music-track-list a:hover{color:#617900}.music-track-list b{font-size:14px;font-weight:500;color:#617900}
-@media(max-width:760px){.music-downloads{margin-top:52px;padding:22px}.music-downloads-heading{display:block;padding-bottom:22px}.music-downloads h3{font-size:48px}.music-downloads-all{margin-top:23px}.music-downloads-intro{margin:22px 0 29px!important}.music-track-list{grid-template-columns:1fr;gap:0}.music-track-list li{grid-template-columns:25px minmax(0,1fr);gap:10px;padding:15px 0}.music-track-list a{grid-column:2;justify-self:start;margin-top:1px}.music-track-list p{font-size:12px!important}}
+.music-downloads-intro{max-width:560px;margin:24px 0 0!important;color:#555752!important;font-size:13px!important;line-height:1.7!important}
+@media(max-width:760px){.music-downloads{margin-top:52px;padding:22px}.music-downloads-heading{display:block}.music-downloads h3{font-size:48px}.music-downloads-all{margin-top:23px}.music-downloads-intro{margin-top:22px!important}}
